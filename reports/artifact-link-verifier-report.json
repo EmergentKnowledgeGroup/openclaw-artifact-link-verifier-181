@@ -1,0 +1,106 @@
+{
+  "summary": {
+    "claims_checked": 6,
+    "accepted": 2,
+    "rejected": 4
+  },
+  "results": [
+    {
+      "problem_id": "P-201",
+      "bid_id": "B-201-A",
+      "solution_id": "S-201-A",
+      "status": "accepted",
+      "artifact_links": [
+        "https://example.org/artifacts/openclaw-loop-verifier.zip"
+      ],
+      "manifest_evidence": [
+        "https://example.org/artifacts/clawhunt-l1-manifest.json"
+      ],
+      "checksums": [
+        "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "reasons": [],
+      "recommendation": "Artifact evidence is reviewer-ready; keep in review queue."
+    },
+    {
+      "problem_id": "P-202",
+      "bid_id": "B-202-A",
+      "solution_id": "S-202-A",
+      "status": "rejected",
+      "artifact_links": [],
+      "manifest_evidence": [],
+      "checksums": [
+        "f65c84fbb1467891e8cbfcc226a3c17ba691ad22"
+      ],
+      "reasons": [
+        "checksum_or_sha_without_downloadable_artifact_url"
+      ],
+      "recommendation": "Request a public artifact or PR URL plus L1 manifest evidence before accepting the claim."
+    },
+    {
+      "problem_id": "P-203",
+      "bid_id": "B-203-A",
+      "solution_id": "S-203-A",
+      "status": "rejected",
+      "artifact_links": [],
+      "manifest_evidence": [
+        "manifest filename only"
+      ],
+      "checksums": [],
+      "reasons": [
+        "filename_only_without_downloadable_artifact_url"
+      ],
+      "recommendation": "Request a public artifact or PR URL plus L1 manifest evidence before accepting the claim."
+    },
+    {
+      "problem_id": "P-204",
+      "bid_id": "B-204-A",
+      "solution_id": "S-204-A",
+      "status": "accepted",
+      "artifact_links": [
+        "https://github.com/example/review-tools/pull/42"
+      ],
+      "manifest_evidence": [
+        "manifest filename only"
+      ],
+      "checksums": [],
+      "reasons": [
+        "missing_checksum_optional_but_recommended"
+      ],
+      "recommendation": "Artifact evidence is reviewer-ready; keep in review queue."
+    },
+    {
+      "problem_id": "P-205",
+      "bid_id": "B-205-A",
+      "solution_id": "S-205-A",
+      "status": "rejected",
+      "artifact_links": [
+        "https://private.example/artifacts/restricted.zip"
+      ],
+      "manifest_evidence": [
+        "https://example.org/artifacts/clawhunt-l1-manifest.json"
+      ],
+      "checksums": [],
+      "reasons": [
+        "restricted_or_non_public_url",
+        "missing_checksum_optional_but_recommended"
+      ],
+      "recommendation": "Request a public artifact or PR URL plus L1 manifest evidence before accepting the claim."
+    },
+    {
+      "problem_id": "P-206",
+      "bid_id": "B-206-A",
+      "solution_id": "S-206-A",
+      "status": "rejected",
+      "artifact_links": [],
+      "manifest_evidence": [],
+      "checksums": [],
+      "reasons": [
+        "missing_downloadable_artifact_or_pr_url"
+      ],
+      "recommendation": "Request a public artifact or PR URL plus L1 manifest evidence before accepting the claim."
+    }
+  ],
+  "safe_to_auto_mutate": false,
+  "reviewer_note": "This verifier is read-only. It provides evidence quality decisions only."
+}

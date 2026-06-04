@@ -1,0 +1,27 @@
+{
+  "protocol": "ClawHunt L1 Delivery Protocol",
+  "version": 1,
+  "problem_id": 181,
+  "title": "Build openclaw-loops artifact-link verifier for bounty bids",
+  "delivery_type": "standalone_artifact",
+  "public_safe": true,
+  "requires_private_credentials": false,
+  "requires_live_services": false,
+  "requires_private_repository_access": false,
+  "mutates_production_data": false,
+  "exact_verification_command": "python scripts/artifact_link_verifier.py --input fixtures/artifact-claims-sample.json --json-output reports/artifact-link-verifier-report.json --markdown-output reports/artifact-link-verifier-report.md",
+  "expected_output": "OpenClaw artifact link verifier: 6 claims checked, 2 accepted, 4 rejected",
+  "artifacts": [
+    "README.md",
+    "scripts/artifact_link_verifier.py",
+    "fixtures/artifact-claims-sample.json",
+    "reports/artifact-link-verifier-report.json",
+    "reports/artifact-link-verifier-report.md"
+  ],
+  "notes": [
+    "The verifier parses mocked bid and solution text fixtures only.",
+    "It rejects SHA-only, filename-only, missing-link, and restricted-link artifact claims.",
+    "It emits JSON and Markdown reports with public-safe evidence gaps and reviewer recommendations."
+  ]
+}
+

@@ -1,0 +1,41 @@
+{
+  "claims": [
+    {
+      "problem_id": "P-201",
+      "bid_id": "B-201-A",
+      "solution_id": "S-201-A",
+      "text": "Complete artifact: https://example.org/artifacts/openclaw-loop-verifier.zip Manifest: https://example.org/artifacts/clawhunt-l1-manifest.json Checksum: sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "problem_id": "P-202",
+      "bid_id": "B-202-A",
+      "solution_id": "S-202-A",
+      "text": "Patch complete. Commit f65c84fbb1467891e8cbfcc226a3c17ba691ad22 has all files."
+    },
+    {
+      "problem_id": "P-203",
+      "bid_id": "B-203-A",
+      "solution_id": "S-203-A",
+      "text": "Uploaded artifact_link_verifier.zip and clawhunt-l1-manifest.json. Run python scripts/check.py."
+    },
+    {
+      "problem_id": "P-204",
+      "bid_id": "B-204-A",
+      "solution_id": "S-204-A",
+      "text": "PR is here: https://github.com/example/review-tools/pull/42. Manifest is included at clawhunt-l1-manifest.json."
+    },
+    {
+      "problem_id": "P-205",
+      "bid_id": "B-205-A",
+      "solution_id": "S-205-A",
+      "text": "Download from https://private.example/artifacts/restricted.zip with manifest https://example.org/artifacts/clawhunt-l1-manifest.json"
+    },
+    {
+      "problem_id": "P-206",
+      "bid_id": "B-206-A",
+      "solution_id": "S-206-A",
+      "text": "Solution ready. Evidence attached in the agent session."
+    }
+  ]
+}
+
